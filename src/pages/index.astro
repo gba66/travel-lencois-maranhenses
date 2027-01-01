@@ -40,10 +40,11 @@ const utility = destination.utility as {
 
 const latestGuides = await getCollection('guides', ({ data }) => !data.draft);
 
-const hero = theme.overrides.hero;
-const isEditorial = hero === 'editorial';
-const isCompact = hero === 'compact';
-const isIndex = hero === 'index';
+// Avenora floating snapshot card reuses the verified glance facts; the
+// standalone glance strip is omitted via theme sectionOrder to avoid repeats.
+const glance = ((destination.at_a_glance as { label: string; value: string }[]) ?? [])
+  .filter((g) => g.label && g.value)
+  .slice(0, 4);
 
 // Entity disambiguation: quick_facts double-written as the visible second-screen
 // <dl> AND as TouristDestination JSON-LD (additionalProperty / geo / containedInPlace).
@@ -78,7 +79,6 @@ const graph = [
 // it doubles as the og:image (hero/OG same-source rule).
 const heroImage = destination.hero_image;
 const focal = heroImage?.focal_point ?? '50% 50%';
-const heroPlate = Boolean(heroImage);
 const regions = (destination.regions ?? []) as { slug: string; name: string; summary: string }[];
 const regionImages: Record<string, { src: string; alt: string; width: number; height: number; credit: string; license: string; focal_point: string }> = {};
 ---
@@ -90,25 +90,57 @@ const regionImages: Record<string, { src: string; alt: string; width: number; he
   image={heroImage?.src ?? null}
   graph={graph}
 >
-  <section class:list={['hero', { 'hero--plate': heroPlate, 'hero--compact': isCompact && !heroPlate, 'hero--index': isIndex && !heroPlate, 'hero--editorial': isEditorial && !heroPlate }]}>
+  <section class="av-hero">
     {heroImage && (
-      <figure class="hero__figure">
+      <figure class="av-hero__media">
         <img
-          class="hero__image"
           src={heroImage.src}
           alt={heroImage.alt || destination.name}
           width={heroImage.width}
           height={heroImage.height}
           fetchpriority="high"
-          style={`aspect-ratio: ${heroImage.width} / ${heroImage.height}; object-position: ${focal};`}
+          style={`object-position: ${focal};`}
         />
-        <figcaption class="hero__credit">{heroImage.credit} · {heroImage.license}</figcaption>
+        <figcaption class="av-hero__credit">{heroImage.credit} · {heroImage.license}</figcaption>
       </figure>
     )}
-    <div class="hero__text">
-      <p class="hero__kicker">{destination.country}</p>
-      <h1>{destination.name || site.name}</h1>
-      {destination.summary && <p class="hero__summary">{destination.summary}</p>}
+    <div class="av-hero__veil" aria-hidden="true"></div>
+    <div class="av-hero__inner">
+      <div class="av-hero__copy">
+        <p class="av-hero__kicker">{destination.country}</p>
+        <h1>{destination.name || site.name}</h1>
+        {destination.summary && <p class="av-hero__summary">{destination.summary}</p>}
+        <div class="av-hero__actions">
+          <a class="av-btn av-btn--primary" href="/guides/">
+            <span>Explore the guides</span>
+            <span class="av-btn__arrow" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+                <path d="M3 8h9M8.5 4 12.5 8l-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+          </a>
+          <a class="av-btn av-btn--ghost" href="/getting-here/">Getting here</a>
+        </div>
+      </div>
+      {glance.length > 0 && (
+        <aside class="av-snapshot" aria-label="Park at a glance">
+          <p class="av-snapshot__title">Park snapshot</p>
+          <dl class="av-snapshot__list">
+            {glance.map((g) => (
+              <div>
+                <dt>{g.label}</dt>
+                <dd>{g.value}</dd>
+              </div>
+            ))}
+          </dl>
+          <a class="av-snapshot__link" href="/when-to-visit/">
+            Plan the timing
+            <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3 8h9M8.5 4 12.5 8l-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </aside>
+      )}
     </div>
   </section>
 

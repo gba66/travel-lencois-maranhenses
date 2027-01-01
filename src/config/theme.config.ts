@@ -26,7 +26,8 @@ export const theme: ThemeConfig = {
   overrides: {
     hero: 'editorial',
     cardStyle: 'a',
-    // Empty => archetype-driven order (lib/sections.ts). Fill to override per site.
-    sectionOrder: [],
+    // Avenora hero carries the glance snapshot card, so the standalone
+    // glance strip is omitted; rest follows the landmark archetype order.
+    sectionOrder: ['answer', 'quick-facts', 'destination', 'collections', 'featured', 'utility', 'stay', 'latest', 'subscribe'],
   },
 };

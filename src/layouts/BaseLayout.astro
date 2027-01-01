@@ -4,13 +4,15 @@
  * Content never lives here — it comes from src/data + src/content/guides.
  */
 import '../styles/fonts.css';
-import '../styles/fonts.css';
 import '../styles/tokens.css';
 import '../styles/site-visual.css';
 // Theme packs: static imports so Vite bundles exactly one per site build.
 import '../themes/editorial-mag.css';
 import '../themes/practical-guide.css';
 import '../themes/portal-index.css';
+// Site-specific structural skin (Avenora): loaded last so it can reshape
+// header/hero/cards without forking the shared component contracts.
+import '../styles/avenora.css';
 
 import { site, siteOrigin, activeLocales } from '../config/site.config';
 import { theme } from '../config/theme.config';
@@ -41,6 +43,7 @@ const altHref = (code: string) => `${siteOrigin}${code === site.defaultLocale ? 
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#fbfbfb" />
+    <meta name="theme-color" media="(max-width: 900px)" content="#020e26" />
     <link rel="preload" href="/fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin />
     <title>{meta.title} | {site.name}</title>
     <meta name="description" content={meta.description} />
