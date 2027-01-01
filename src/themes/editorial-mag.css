@@ -1,20 +1,58 @@
-/* Theme pack A · editorial-mag — magazine-style destination guide.
- * L1 raw tokens ONLY here; components never import this file directly. */
+/* Theme pack A · editorial-mag — LENCOIS-MARANHENSES EDITION (L1 raw values).
+ *
+ * Visual grammar adapted from the "Avenora" reference template in
+ * templates/_reference-scrape/gallery/index.html: palette, type pairing,
+ * proportion and card rhythm only. No source HTML, CSS, copy, brand words,
+ * logos or photography from the reference are carried over.
+ *
+ * Text/background pairs are chosen for WCAG AA (4.5:1 body, 3:1 large/UI);
+ * fact status colours always appear with a text label. */
 
-/* Activated by data-theme on <html> (set from theme.config in BaseLayout). */
 html[data-theme='editorial-mag'] {
-  --c-bg: #fbf9f4;
-  --c-surface: #f1ede3;
-  --c-sunken: #e6e0d2;
-  --c-ink: #23201a;
-  --c-ink-muted: #6b6557;
-  --c-ink-inverse: #fbf9f4;
-  --c-accent: #9a3b26;
-  --c-accent-contrast: #fbf9f4;
-  --c-accent-soft: rgba(154, 59, 38, 0.12);
-  --c-border: #d9d1bf;
-  --c-focus: #b3700f;
-  --f-display: 'Iowan Old Style', Georgia, serif;
-  --f-body: 'Public Sans', system-ui, sans-serif;
-  --r-card: 4px;
+  color-scheme: light;
+
+  --c-bg: #fbfbfb;
+  --c-surface: #ecf2f6;
+  --c-sunken: #e3edf7;
+  --c-dark: #020e26;
+  --c-ink-on-dark: #ffffff;
+  --c-ink-on-dark-muted: #cfd3d8;
+
+  --c-ink: #020e26;
+  --c-ink-muted: #4b5b6b;
+  --c-ink-inverse: #ffffff;
+
+  --c-accent: #005fb8;
+  --c-accent-deep: #020e26;
+  --c-accent-contrast: #ffffff;
+  --c-accent-soft: rgba(0, 130, 243, 0.10);
+  --c-plum: #020e26;
+  --c-plum-soft: rgba(0, 130, 243, 0.10);
+  --c-gold: #005fb8;
+  --c-gold-bright: #cfd3d8;
+  --c-gold-soft: rgba(0, 130, 243, 0.10);
+
+  --c-border: #c8d8e6;
+  --c-border-strong: #8eaecb;
+  --c-focus: #005fb8;
+
+  --c-status-verified: #23513c;
+  --c-status-verified-bg: #e6efe9;
+  --c-status-probable: #6a5316;
+  --c-status-probable-bg: #f3ecdc;
+  --c-status-conflicting: #842b24;
+  --c-status-conflicting-bg: #f5e4e1;
+
+  --f-display: 'Inter Tight', Arial, sans-serif;
+  --f-body: 'Instrument Sans', Arial, sans-serif;
+
+  --r-card: 14px;
+  --r-frame: 18px;
+  --sh-card: none;
+  --sh-lift: 0 12px 30px -22px rgba(20, 20, 20, 0.28);
+  --sh-plate: none;
+}
+
+html[data-theme='editorial-mag'] body {
+  background-image: none;
 }

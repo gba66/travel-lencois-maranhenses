@@ -1,0 +1,42 @@
+/* Per-site visual grammar — adapted from the Avenora reference template. */
+/* Avenora grammar: deep navy ground, cobalt accent, generous rounded cards. */
+.site-header { padding-block: 14px; }
+.site-header__inner {
+  border-radius: 18px;
+  border: 1px solid rgba(176, 223, 251, 0.24);
+  background: rgba(2, 14, 38, 0.86);
+}
+.site-header__seal { border-radius: 6px; border-color: #3898ec; color: #b0dffb; }
+.site-header__nav li + li::before { background: rgba(176, 223, 251, 0.28); }
+.site-header__nav a[aria-current='page'] { color: #b0dffb; }
+
+.hero--plate {
+  height: clamp(520px, 86vh, 860px);
+  margin-top: -14px;
+  border-radius: 0 0 28px 28px;
+}
+.hero--plate .hero__figure::after {
+  background: linear-gradient(180deg, rgba(2, 14, 38, 0.18) 0%, rgba(2, 14, 38, 0.34) 42%, rgba(2, 14, 38, 0.84) 100%);
+}
+.hero--plate .hero__credit { border-radius: 999px; border-color: rgba(176, 223, 251, 0.4); }
+.hero--plate .hero__kicker { color: #b0dffb; }
+.hero--plate h1 {
+  font-size: clamp(3.2rem, 2rem + 5.4vw, 6.4rem);
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  line-height: 0.98;
+}
+.hero--plate .hero__summary { max-width: 46ch; }
+
+.region-card__media { padding: 14px; border-radius: 18px; background: #ecf2f6; }
+.region-card__media img { border-radius: 8px; }
+.region-card__media figcaption { border-radius: 999px; background: rgba(2, 14, 38, 0.7); border-color: rgba(176, 223, 251, 0.32); }
+.region-card__name { font-weight: 600; letter-spacing: -0.01em; text-transform: none; }
+.home-collections__grid .card, .utility-widget, .logistics-note { border-radius: 14px; }
+.site-footer { background: #020e26; }
+.site-footer__base { padding-top: 28px; border-top: 1px solid rgba(176, 223, 251, 0.18); }
+
+@media (max-width: 760px) {
+  .site-header__inner { border-radius: 0; background: rgba(2, 14, 38, 0.96); }
+  .hero--plate { border-radius: 0 0 20px 20px; }
+}
