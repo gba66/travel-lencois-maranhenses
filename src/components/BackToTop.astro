@@ -1,0 +1,105 @@
+---
+/**
+ * Floating back-to-top control. Visibility is scroll-gated in JS; the button
+ * stays out of the tab order until visible via `visibility`.
+ */
+---
+
+<button
+  type="button"
+  class="to-top"
+  data-to-top
+  aria-label="Back to top"
+>
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+    <path d="M12 19V5M5.5 11.5 12 5l6.5 6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+  </svg>
+</button>
+
+<style>
+  .to-top {
+    position: fixed;
+    right: max(18px, env(safe-area-inset-right));
+    bottom: max(18px, env(safe-area-inset-bottom));
+    z-index: 70;
+    width: 50px;
+    height: 50px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    border-radius: 999px;
+    background: var(--av-blue, #005fb8);
+    color: #fff;
+    cursor: pointer;
+    box-shadow: 0 18px 38px -18px rgba(2, 14, 38, 0.72);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(12px) scale(0.96);
+    transition: opacity 0.2s ease, transform 0.2s ease, background-color 0.2s ease, visibility 0.2s;
+  }
+
+  .to-top.is-visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0) scale(1);
+  }
+
+  .to-top:hover {
+    background: #004a91;
+    transform: translateY(-2px);
+  }
+
+  .to-top:active {
+    transform: translateY(0) scale(0.97);
+  }
+
+  .to-top:focus-visible {
+    outline: 3px solid rgba(0, 95, 184, 0.38);
+    outline-offset: 3px;
+  }
+
+  @media (max-width: 560px) {
+    .to-top {
+      width: 46px;
+      height: 46px;
+      right: max(14px, env(safe-area-inset-right));
+      bottom: max(14px, env(safe-area-inset-bottom));
+    }
+  }
+
+  @media print {
+    .to-top {
+      display: none;
+    }
+  }
+</style>
+
+<script>
+  const button = document.querySelector<HTMLButtonElement>('[data-to-top]');
+
+  if (button) {
+    let ticking = false;
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+    const update = () => {
+      button.classList.toggle('is-visible', window.scrollY > 640);
+      ticking = false;
+    };
+
+    window.addEventListener('scroll', () => {
+      if (!ticking) {
+        window.requestAnimationFrame(update);
+        ticking = true;
+      }
+    }, { passive: true });
+
+    update();
+
+    button.addEventListener('click', () => {
+      window.scrollTo({
+        top: 0,
+        behavior: reducedMotion.matches ? 'auto' : 'smooth',
+      });
+    });
+  }
+</script>

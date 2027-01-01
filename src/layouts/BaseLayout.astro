@@ -18,6 +18,7 @@ import { site, siteOrigin, activeLocales } from '../config/site.config';
 import { theme } from '../config/theme.config';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
+import BackToTop from '../components/BackToTop.astro';
 import { pageMeta, type PageMeta } from '../lib/seo';
 import { graphJsonLd, jsonldSerialize } from '../lib/jsonld';
 
@@ -88,5 +89,6 @@ const altHref = (code: string) => `${siteOrigin}${code === site.defaultLocale ? 
       <slot />
     </main>
     <SiteFooter />
+    <BackToTop />
   </body>
 </html>
