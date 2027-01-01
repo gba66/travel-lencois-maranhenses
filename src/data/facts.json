@@ -1,1 +1,74 @@
-[]
+[
+  {
+    "id": "unesco-ref-1611",
+    "label": "UNESCO status",
+    "value": "Lencois Maranhenses National Park - UNESCO Natural World Heritage ref 1611, inscribed in 2024, criteria (vii) and (viii)",
+    "status": "verified",
+    "source_url": "https://whc.unesco.org/en/list/1611/",
+    "checked_on": "2027-01-01"
+  },
+  {
+    "id": "dune-field-scale",
+    "label": "Scale",
+    "value": "A 156,562 ha property encompassing 90,000 ha of dune fields - both stable and shifting dunes, the largest in South America - along an 80 km coastline",
+    "status": "verified",
+    "source_url": "https://whc.unesco.org/en/list/1611/",
+    "checked_on": "2027-01-01"
+  },
+  {
+    "id": "barchans-rain-lagoons",
+    "label": "How it works",
+    "value": "Prevailing winds shape the dunes into long chains of barchans, filled in the rainy season to create lagoons of various colours, shapes, sizes and depths - exclusively fed by rainwater",
+    "status": "verified",
+    "source_url": "https://whc.unesco.org/en/list/1611/",
+    "checked_on": "2027-01-01"
+  },
+  {
+    "id": "best-scenery-lagoons-full",
+    "label": "The spectacle",
+    "value": "UNESCO: the property reveals its best scenery when the lagoons reach their maximum volume, creating rare beauty",
+    "status": "verified",
+    "source_url": "https://whc.unesco.org/en/list/1611/",
+    "checked_on": "2027-01-01"
+  },
+  {
+    "id": "park-open-all-year",
+    "label": "Opening",
+    "value": "The park is open to visitation all year round, per ICMBio's official visitor page",
+    "status": "verified",
+    "source_url": "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/marinho/lista-de-ucs/parna-dos-lencois-maranhenses/paginas-site-parna-dos-lencois-maranhenses-ma/orientacoes-ao-visitante",
+    "checked_on": "2027-01-01"
+  },
+  {
+    "id": "no-entrance-fee",
+    "label": "Entrance fee",
+    "value": "ICMBio charges no visitation fee for the park; local accredited agencies and operators charge for their own services",
+    "status": "verified",
+    "source_url": "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/marinho/lista-de-ucs/parna-dos-lencois-maranhenses/paginas-site-parna-dos-lencois-maranhenses-ma/orientacoes-ao-visitante",
+    "checked_on": "2027-01-01"
+  },
+  {
+    "id": "gateways-access",
+    "label": "Getting there",
+    "value": "Main gateway towns are Barreirinhas and Santo Amaro do Maranhao (plus Humberto de Campos and Primeira Cruz); nearest airports are Sao Luis (SLZ) and Parnaiba (PHB), then road via BR-135 and MA-402",
+    "status": "verified",
+    "source_url": "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/marinho/lista-de-ucs/parna-dos-lencois-maranhenses/paginas-site-parna-dos-lencois-maranhenses-ma/orientacoes-ao-visitante",
+    "checked_on": "2027-01-01"
+  },
+  {
+    "id": "accredited-only",
+    "label": "Inside the park",
+    "value": "Visitor transport and guiding must be by vehicles, drivers and guides accredited by ICMBio (Portaria 199/2017 and the park management plan) - always use authorised providers",
+    "status": "verified",
+    "source_url": "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/marinho/lista-de-ucs/parna-dos-lencois-maranhenses/paginas-site-parna-dos-lencois-maranhenses-ma/orientacoes-ao-visitante",
+    "checked_on": "2027-01-01"
+  },
+  {
+    "id": "travessia-water",
+    "label": "The travessia",
+    "value": "The multi-day crossing trek recommends at least three litres of water per person per day; support points exist only in the Primitive Zone, at the oases of Baixa Grande and Queimada dos Britos",
+    "status": "verified",
+    "source_url": "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/marinho/lista-de-ucs/parna-dos-lencois-maranhenses/paginas-site-parna-dos-lencois-maranhenses-ma/orientacoes-ao-visitante",
+    "checked_on": "2027-01-01"
+  }
+]

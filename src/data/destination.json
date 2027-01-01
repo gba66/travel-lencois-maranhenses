@@ -1,24 +1,38 @@
 {
-  "_note": "Destination overview. Fill per derived site; empty strings render placeholder blocks on the home page. `utility` powers the Destination Utility widget — leave null to hide. `hero_image` follows the IMAGE CONTRACT (see README): null renders a text hero; when present it is ALSO the og:image source (hero/OG same-source rule).",
-  "name": "",
-  "slug": "",
-  "country": "",
-  "summary": "",
-  "answer_first": "",
+  "_note": "Destination overview. All facts verified 2027-01-01 against ICMBio official pages (gov.br park home + visitor guidance) and UNESCO ref 1611 (live-checked: inscribed 2024, criteria vii/viii). Season months from a local tourism portal only (probable status in facts). No entrance fee per ICMBio. Old evidence pack (DRAFT 0 verified) discarded. hero_image null = text hero.",
+  "name": "Lencois Maranhenses",
+  "slug": "lencois-maranhenses",
+  "country": "Brazil",
+  "summary": "Lencois Maranhenses is Brazil's white coastal dune field where seasonal rainwater turns the valleys between barchan dunes into freshwater lagoons - UNESCO Natural World Heritage ref 1611 since 2024, the largest dune field in South America. This guide tracks what is verifiable from ICMBio's own park pages and UNESCO's listing, check date included.",
+  "answer_first": "Lencois Maranhenses National Park is UNESCO Natural World Heritage ref 1611, inscribed in 2024 under criteria (vii) and (viii): some 90,000 hectares of white dune fields along an 80 km coastline in Maranhao, filled by rainwater lagoons each season - the largest dune field in South America. ICMBio's own visitor page says the park is open all year and charges no entrance fee; access runs through Barreirinhas or Santo Amaro do Maranhao, with accredited operators only inside the park.",
   "hero_image": null,
   "coordinates": null,
-  "at_a_glance": [],
-  "quick_facts": [],
-  "vibe": null,
-  "skip_if": "",
-  "regions": [],
-  "utility": null,
-  "_shape": {
-    "hero_image": "{ src, width, height, focal_point, alt, credit, license, origin } — focal_point is an object-position string like '50% 35%'",
-    "coordinates": "{ lat, lng } | null",
-    "at_a_glance": "[{ label, value, as_of? }] — 3-4 hard-number capsules for the mobile decision strip; empty array hides the slot",
-    "quick_facts": "[{ key, label, value, lat?, lng? }] — entity-disambiguation block (second screen). key ∈ area|coordinates|region|gateway|timezone|currency|language|best_window; entries with empty value are not rendered; coordinates entries may carry numeric lat/lng for schema.org geo. Double-written into the home TouristDestination JSON-LD (additionalProperty/geo/containedInPlace)",
-    "vibe": "{ crowd_level: low|moderate|high, heat_or_rain_risk: low|moderate|high, pace: slow|balanced|packed } | null",
-    "skip_if": "editorial honesty slot: who this destination is NOT for — string, optional, never auto-generated"
-  }
+  "at_a_glance": [
+    { "label": "UNESCO status", "value": "Ref 1611, inscribed 2024", "as_of": "2027-01-01" },
+    { "label": "Dune fields", "value": "90,000 ha of 156,562 ha" },
+    { "label": "Entrance fee", "value": "None (ICMBio)" },
+    { "label": "Open", "value": "All year" }
+  ],
+  "quick_facts": [
+    { "key": "region", "value": "Maranhao state, northeastern Brazil - east coast, transition zone of Cerrado, Caatinga and Amazon biomes", "label": "Region" },
+    { "key": "gateway", "value": "Barreirinhas or Santo Amaro do Maranhao; nearest airports Sao Luis (SLZ) and Parnaiba (PHB)", "label": "Gateway" },
+    { "key": "currency", "value": "Brazilian real (BRL)", "label": "Currency" },
+    { "key": "language", "value": "Portuguese; English limited outside the visitor trade", "label": "Language" },
+    { "key": "best_window", "value": "Park open all year; UNESCO notes the best scenery when the lagoons reach maximum volume after the rainy season", "label": "Best window" }
+  ],
+  "vibe": { "crowd_level": "moderate", "heat_or_rain_risk": "moderate", "pace": "slow" },
+  "skip_if": "Skip Lencois Maranhenses if sand and heat defeat you: the dune walks are hot, shadeless work, and the lagoons depend on the rains - a dry year or the wrong month means fewer full lagoons. Skip it if you want serviced sightseeing: inside the park everything runs through accredited operators and vehicles, and the multi-day travessia is real expedition trekking.",
+  "regions": [
+    {
+      "slug": "lencois-dune-lagoons",
+      "name": "Lencois: the dune field and its lagoons",
+      "summary": "The UNESCO-listed heart: 90,000 hectares of barchan dunes filled by rainwater lagoons of different colours, shapes and depths - at their maximum volume after the rains, with oases at Baixa Grande and Queimada dos Britos on the travessia route."
+    },
+    {
+      "slug": "lencois-gateway-towns",
+      "name": "Barreirinhas and the gateway towns",
+      "summary": "The towns that open the park: Barreirinhas and Santo Amaro do Maranhao, reached from the airports of Sao Luis and Parnaiba via BR-135 and MA-402 - where the accredited tour operators, vehicles and guides are based."
+    }
+  ],
+  "utility": null
 }

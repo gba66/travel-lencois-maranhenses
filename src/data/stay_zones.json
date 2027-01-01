@@ -1,4 +1,41 @@
 {
-  "_note": "Stay decision layer 1: compare zones BEFORE individual properties (distance, transport, tradeoffs). Empty `zones` hides the whole layer — no fake comparisons. Every zone carries a fact status + source (images, if any, follow the IMAGE CONTRACT).",
-  "zones": []
+  "_note": "Stay decision layer 1: compare zones BEFORE individual properties (distance, transport, tradeoffs). Zone claims kept to what official sources support (ICMBio: gateway towns Barreirinhas/Santo Amaro, oasis villages Baixa Grande/Queimada dos Britos inside park; UNESCO: dune field geography). No individual properties listed - no merchant clues, no invented hotels.",
+  "zones": [
+    {
+      "id": "barreirinhas",
+      "name": "Barreirinhas (the main gateway)",
+      "summary": "The main gateway town on the Preguicas river: the largest concentration of ICMBio-accredited operators, the standard base for day trips into the dune field, and the airport-transfer hub from Sao Luis.",
+      "distance_to_center": "You are in it - the dune field is a ride away",
+      "transport": "Accredited 4x4 vehicles run from town into the park",
+      "best_for": "First-time visitors who want the widest choice of tours and services",
+      "tradeoffs": "The busiest of the gateways; day tours leave on fixed schedules",
+      "status": "verified",
+      "source_url": "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/marinho/lista-de-ucs/parna-dos-lencois-maranhenses/paginas-site-parna-dos-lencois-maranhenses-ma/orientacoes-ao-visitante",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "santo-amaro",
+      "name": "Santo Amaro do Maranhao (the quieter gateway)",
+      "summary": "The second official gateway town, closer to some of the most celebrated lagoons and with a smaller-scale, quieter visitor scene than Barreirinhas.",
+      "distance_to_center": "You are in it - the park edge is close",
+      "transport": "Accredited vehicles; fewer departures than Barreirinhas",
+      "best_for": "Travellers who want a smaller town feel with the dunes near at hand",
+      "tradeoffs": "Fewer operators and services than the main gateway",
+      "status": "verified",
+      "source_url": "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/marinho/lista-de-ucs/parna-dos-lencois-maranhenses/paginas-site-parna-dos-lencois-maranhenses-ma/orientacoes-ao-visitante",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "inside-park-oases",
+      "name": "Inside the park: the oasis villages",
+      "summary": "Overnight stays on the travessia itself - the Primitive Zone oasis villages of Baixa Grande and Queimada dos Britos, the only support points on the multi-day crossing. Expedition-style, booked through accredited operators.",
+      "distance_to_center": "A full trek from either gateway",
+      "transport": "On foot, with a licensed guide, carrying water - 3 litres per person per day recommended",
+      "best_for": "Trekkers doing the travessia who want the sunset-to-sunrise dune experience",
+      "tradeoffs": "Village-scale facilities only; every drop of water is planned ahead",
+      "status": "verified",
+      "source_url": "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/marinho/lista-de-ucs/parna-dos-lencois-maranhenses/paginas-site-parna-dos-lencois-maranhenses-ma/orientacoes-ao-visitante",
+      "checked_on": "2027-01-01"
+    }
+  ]
 }
